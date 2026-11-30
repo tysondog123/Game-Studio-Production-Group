@@ -493,6 +493,7 @@ GameObject:
   - component: {fileID: 2532487041198461112}
   - component: {fileID: 7286014721689604474}
   - component: {fileID: 6350226970181582244}
+  - component: {fileID: 3217162378101199165}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -908,6 +909,22 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &3217162378101199165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623114725797401302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4522bc2a31137d744a58c47f4138536a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseMenuController
+  gameController: {fileID: 0}
+  PauseMenu: {fileID: 5655051408207058635}
+  convoHistoryUI: {fileID: 6553906086156535513, guid: 1de51b3ae9b6e2342b0f406573a930a0, type: 3}
+  BlankText: {fileID: 3259927848779932750, guid: aecb2689d60f76b488ad909a5d99689d, type: 3}
 --- !u!1 &1807045475952160034
 GameObject:
   m_ObjectHideFlags: 0
@@ -2741,6 +2758,34 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -309.4515
       objectReference: {fileID: 0}
+    - target: {fileID: 4007585148559932129, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4007585148559932129, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4007585148559932129, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 3217162378101199165}
+    - target: {fileID: 4007585148559932129, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4007585148559932129, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: DialogHistory
+      objectReference: {fileID: 0}
+    - target: {fileID: 4007585148559932129, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PauseMenuController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4007585148559932129, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4402278648027141937, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2784,14 +2829,14 @@ PrefabInstance:
     - target: {fileID: 5284998325100831994, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 2532487041198461112}
+      objectReference: {fileID: 3217162378101199165}
     - target: {fileID: 5284998325100831994, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OpenMemories
       objectReference: {fileID: 0}
     - target: {fileID: 5284998325100831994, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayerControls, Assembly-CSharp
+      value: PauseMenuController, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7146741877256029535, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2849,5 +2894,10 @@ PrefabInstance:
 --- !u!224 &4820599941705442868 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 356094742863524648, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
+  m_PrefabInstance: {fileID: 5050554242505151772}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &5655051408207058635 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 607400014479459287, guid: 63bed8c10c7f14a46846241b5164c733, type: 3}
   m_PrefabInstance: {fileID: 5050554242505151772}
   m_PrefabAsset: {fileID: 0}

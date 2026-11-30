@@ -6,6 +6,8 @@ public class _CutsceneManager : MonoBehaviour
     [SerializeField] private GameObject cutscenePanel;
 
     [SerializeField] private VideoPlayer videoPlayer;
+    [SerializeField]
+    GameController gameController;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -19,6 +21,7 @@ public class _CutsceneManager : MonoBehaviour
     private void EndCutscene(VideoPlayer source)
     {
         cutscenePanel.SetActive(false);
+        gameController.loopManager.RemoveAction();
     }
 
     private void OnEnable()

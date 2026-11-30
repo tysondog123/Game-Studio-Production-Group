@@ -13,6 +13,7 @@ public class PauseMenuController : MonoBehaviour
     Transform conversationHistory;
     [SerializeField]
     TextMeshProUGUI BlankText;
+    GameObject MemoryUI;
     public void ToggelPause()
     {
         if (PauseMenu.activeInHierarchy)
@@ -21,7 +22,7 @@ public class PauseMenuController : MonoBehaviour
             PauseMenu.SetActive(false);
             Cursor.visible = false;
             Cursor.lockState = CursorLockMode.Locked;
-            //Destroy(spawnedMemoryMenu);
+            Destroy(MemoryUI);
             Destroy(ConvohistoryUI);
         }
         else
@@ -35,7 +36,7 @@ public class PauseMenuController : MonoBehaviour
 
     public void OpenMemories()
     {
-        gameController.memoryController.LoadAllMemories(PauseMenu);
+        MemoryUI = gameController.memoryController.LoadAllMemories(PauseMenu);
     }
     public void DialogHistory()
     {

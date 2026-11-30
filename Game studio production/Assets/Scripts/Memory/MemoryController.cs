@@ -19,7 +19,7 @@ public class MemoryController : MonoBehaviour
     {
         loopManager = FindFirstObjectByType<TimeLoopManager>();
     }
-    public void LoadCurrentMemories(GameObject MemoryCanvas)
+    public GameObject LoadCurrentMemories(GameObject MemoryCanvas)
     {
         string memoryText;
         OpenMemoryUI(MemoryCanvas);
@@ -46,8 +46,9 @@ public class MemoryController : MonoBehaviour
             }
 
         }
+        return spawnedMemoryMenu;
     }
-    public void LoadAllMemories(GameObject MemoryCanvas)
+    public GameObject LoadAllMemories(GameObject MemoryCanvas)
     {
         string memoryText;
         OpenMemoryUI(MemoryCanvas);
@@ -74,6 +75,7 @@ public class MemoryController : MonoBehaviour
             }
             
         }
+        return spawnedMemoryMenu;
     }
     void OpenMemoryUI(GameObject SummaryCanvas)
     {
